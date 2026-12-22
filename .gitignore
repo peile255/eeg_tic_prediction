@@ -38,7 +38,6 @@ __pycache__/
 *.log
 slurm-*.out
 slurm-*.err
-
 # Individual-level and window-level outputs
 /results/**/predictions*
 /results/**/oof*
@@ -46,3 +45,20 @@ slurm-*.err
 /results/**/individual_*
 /results/**/patient_*
 !/results/**/patient_macro_metrics.csv
+# Restricted research materials
+/results/
+/logs/
+*.tar.gz
+*.zip
+# Local environment and restricted artifacts
+.idea/
+.vscode/
+.ipynb_checkpoints/
+*.out
+*.err
+*.csv
+*.xlsx
+*.pdf
+*.png
+*.tar
+*.gz

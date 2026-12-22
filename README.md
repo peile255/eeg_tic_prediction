@@ -1,15 +1,52 @@
-# EEG Tic Prediction — Reproducible Research
+﻿# EEG Tic Prediction
 
-This repository is intended to contain **reviewed analysis code, HPC job scripts, environment specifications, and aggregate experimental results** for a retrospective evaluation of EEG-based tic prediction.
+Research replication package for:
 
-## Privacy and research integrity
+**Beyond Near-Perfect Accuracy: Investigating Temporal Leakage,
+Evaluation Bias, and Cross-Patient Generalization in EEG-Based
+Tic Prediction**
 
-The study uses clinical EEG records. **Do not commit raw FIF recordings, derived window-level features or labels, patient-level tables, patient identifiers, trained model binaries, API keys, or unreviewed evidence archives.** Keep restricted files on authorized institutional storage. The repository is public.
+## Research objectives
 
-## Syncing from Aoraki
+- Temporal leakage and validation bias.
+- Normalization and calibration sensitivity.
+- Cross-patient generalization.
+- Patient identity and feature interpretation.
+- Retrospective event-level prediction utility.
 
-A Windows PowerShell download-and-review kit has been prepared separately. It creates an allowlisted, checksum-verified Aoraki export; the operator reviews staged changes and explicitly confirms before pushing them to GitHub. Automatic screening does not replace authorization to release research materials.
+## Repository structure
 
-## Manuscript
+- `src/`: experimental Python programs.
+- `pipeline/`: experimental workflow scripts.
+- `slurm/`: HPC job specifications.
+- `configs/`: environment configuration.
+- `docs/`: reproduction documentation.
 
-The manuscript and its supplementary materials are maintained as a separate author-review workstream. Statistical claims require checking against the archived result tables and original logs before submission.
+## Reproduction status
+
+This repository is under preparation.
+
+The original experiments were conducted on an institutional HPC
+environment using restricted clinical EEG records.
+
+Source-code availability does not imply that all experiments can
+be independently reproduced without authorized data access.
+
+See the documentation for experiment mapping and limitations.
+
+## Data availability
+
+Raw clinical EEG, participant-level records, derived feature
+matrices, individual predictions and trained model artifacts
+are not included in the public repository.
+
+## Important limitations
+
+The reconstructed event labels have not been independently
+clinically validated. Retrospective performance should not
+be interpreted as demonstrated clinical deployment utility.
+
+## License
+
+Licensing and public-release authorization remain subject
+to confirmation by the research team.
